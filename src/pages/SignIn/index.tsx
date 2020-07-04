@@ -70,10 +70,10 @@ const SignIn: React.FC = () => {
     <Container>
       <Content>
         <AnimationContainer>
-          <img src={logoImg} alt="gobarber" />
+          <img src={logoImg} alt="ForBarber" />
 
           <Form ref={formRef} onSubmit={handleSubmit}>
-            <h1>Faça seu logon</h1>
+            <h1>Acesse sua conta</h1>
 
             <Input name="email" icon={FiMail} placeholder="E-mail" />
 
@@ -91,7 +91,7 @@ const SignIn: React.FC = () => {
 
           <Link to="/signup">
             <FiLogIn />
-            Criar conta
+            Crie sua conta
           </Link>
         </AnimationContainer>
       </Content>

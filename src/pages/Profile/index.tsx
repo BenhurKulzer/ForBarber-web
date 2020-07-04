@@ -150,7 +150,7 @@ const Profile: React.FC = () => {
             <img
               src={
                 user.avatar_url ||
-                'https://api.adorable.io/avatars/186/abott@adorable.io.png'
+                'https://image.flaticon.com/icons/svg/3048/3048120.svg'
               }
               alt={user.name}
             />

@@ -118,13 +118,13 @@ const Dashboard: React.FC = () => {
     <S.Container>
       <S.Header>
         <S.HeaderContent>
-          <img src={logoImg} alt="Logo gobarber" />
+          <img src={logoImg} alt="Logo ForBarber" />
 
           <S.HeaderProfile>
             <img
               src={
                 user.avatar_url ||
-                'https://api.adorable.io/avatars/56/abott@adorable.io.png'
+                'https://image.flaticon.com/icons/svg/3048/3048120.svg'
               }
               alt={user.name}
             />
@@ -159,7 +159,7 @@ const Dashboard: React.FC = () => {
                 <img
                   src={
                     nextAppointment.user.avatar_url ||
-                    'https://api.adorable.io/avatars/80/abott@adorable.io.png'
+                    'https://image.flaticon.com/icons/svg/3048/3048120.svg'
                   }
                   alt={nextAppointment.user.name}
                 />
@@ -191,7 +191,7 @@ const Dashboard: React.FC = () => {
                   <img
                     src={
                       appointment.user.avatar_url ||
-                      'https://api.adorable.io/avatars/56/abott@adorable.io.png'
+                      'https://image.flaticon.com/icons/svg/3048/3048120.svg'
                     }
                     alt={appointment.user.name}
                   />
@@ -201,6 +201,7 @@ const Dashboard: React.FC = () => {
               </S.Appointment>
             ))}
           </S.Section>
+
           <S.Section>
             <strong>Tarde</strong>
 
@@ -219,7 +220,7 @@ const Dashboard: React.FC = () => {
                   <img
                     src={
                       appointment.user.avatar_url ||
-                      'https://api.adorable.io/avatars/56/abott@adorable.io.png'
+                      'https://image.flaticon.com/icons/svg/3048/3048120.svg'
                     }
                     alt={appointment.user.name}
                   />
@@ -230,6 +231,7 @@ const Dashboard: React.FC = () => {
             ))}
           </S.Section>
         </S.Schedule>
+
         <S.Calendar>
           <DayPicker
             weekdaysShort={['D', 'S', 'T', 'Q', 'Q', 'S', 'S']}

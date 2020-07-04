@@ -32,7 +32,7 @@ export const HeaderContent = styled.div`
 export const HeaderProfile = styled.div`
   display: flex;
   align-items: center;
-  margin-left: 80px;
+  margin-left: 20px;
 
   img {
     width: 56px;
@@ -66,11 +66,20 @@ export const Content = styled.main`
   max-width: 1120px;
   margin: 64px auto;
   display: flex;
+  flex-wrap: wrap;
+
+  @media (max-width: 600px) {
+    margin: 20px auto;
+  }
 `;
 
 export const Schedule = styled.div`
   flex: 1;
-  margin-right: 120px;
+  padding: 10px;
+
+  @media (max-width: 600px) {
+    order: 2;
+  }
 
   h1 {
     font-size: 36px;
@@ -217,6 +226,7 @@ export const Appointment = styled.div`
 
 export const Calendar = styled.aside`
   width: 380px;
+  padding: 10px;
 
   .DayPicker {
     background: #28262e;
