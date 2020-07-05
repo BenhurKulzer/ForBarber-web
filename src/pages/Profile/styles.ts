@@ -10,6 +10,8 @@ export const Container = styled.div`
     align-items: center;
 
     div {
+      margin-left: 10px;
+      padding: 10px;
       width: 100%;
       max-width: 1120px;
       margin: 0 auto;
@@ -17,11 +19,15 @@ export const Container = styled.div`
       svg {
         color: #999591;
         transition: color 0.3s;
+        transition: padding 0.8s;
       }
 
       a:hover {
         svg {
           color: ${lighten(0.2, '#999591')};
+          background: #393740;
+          border-radius: 6px;
+          padding: 5px;
         }
       }
     }

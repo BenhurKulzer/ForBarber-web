@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import { shade } from 'polished';
+import { shade, lighten } from 'polished';
 
 export const Container = styled.div``;
 
@@ -16,15 +16,31 @@ export const HeaderContent = styled.div`
 
   > img {
     height: 80px;
+
+    @media (max-width: 650px) {
+      display: none;
+    }
   }
 
   button {
     margin-left: auto;
+    margin-right: 10px;
     background: none;
     border: none;
 
     svg {
       color: #999591;
+      transition: color 0.3s;
+      transition: padding 0.8s;
+    }
+  }
+
+  button:hover {
+    svg {
+      color: ${lighten(0.2, '#999591')};
+      background: #393740;
+      border-radius: 6px;
+      padding: 3px;
     }
   }
 `;
@@ -68,7 +84,7 @@ export const Content = styled.main`
   display: flex;
   flex-wrap: wrap;
 
-  @media (max-width: 600px) {
+  @media (max-width: 750px) {
     margin: 20px auto;
   }
 `;
@@ -77,7 +93,7 @@ export const Schedule = styled.div`
   flex: 1;
   padding: 10px;
 
-  @media (max-width: 600px) {
+  @media (max-width: 650px) {
     order: 2;
   }
 
@@ -225,8 +241,10 @@ export const Appointment = styled.div`
 `;
 
 export const Calendar = styled.aside`
-  width: 380px;
   padding: 10px;
+  min-width: 320px;
+  max-width: 450px;
+  flex: auto;
 
   .DayPicker {
     background: #28262e;

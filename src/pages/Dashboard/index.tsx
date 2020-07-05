@@ -138,7 +138,7 @@ const Dashboard: React.FC = () => {
           </S.HeaderProfile>
 
           <button type="button" onClick={signOut}>
-            <FiPower size={20} />
+            <FiPower size={28} />
           </button>
         </S.HeaderContent>
       </S.Header>
@@ -159,7 +159,7 @@ const Dashboard: React.FC = () => {
                 <img
                   src={
                     nextAppointment.user.avatar_url ||
-                    'https://image.flaticon.com/icons/svg/3048/3048120.svg'
+                    'https://image.flaticon.com/icons/svg/949/949680.svg'
                   }
                   alt={nextAppointment.user.name}
                 />
@@ -191,7 +191,7 @@ const Dashboard: React.FC = () => {
                   <img
                     src={
                       appointment.user.avatar_url ||
-                      'https://image.flaticon.com/icons/svg/3048/3048120.svg'
+                      'https://image.flaticon.com/icons/svg/949/949680.svg'
                     }
                     alt={appointment.user.name}
                   />
@@ -220,7 +220,7 @@ const Dashboard: React.FC = () => {
                   <img
                     src={
                       appointment.user.avatar_url ||
-                      'https://image.flaticon.com/icons/svg/3048/3048120.svg'
+                      'https://image.flaticon.com/icons/svg/949/949680.svg'
                     }
                     alt={appointment.user.name}
                   />
